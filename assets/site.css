@@ -34,9 +34,6 @@ footer a{text-decoration:none}
 .card h3{margin-top:16px;color:var(--ink);font-size:17px;font-weight:700}
 .card p{margin-top:4px;color:var(--body)}
 .card.soon .shot{display:flex;align-items:center;justify-content:center;color:var(--soft);font-size:13px;letter-spacing:.1em;text-transform:uppercase}
-.how{margin-top:104px;display:grid;grid-template-columns:repeat(3,1fr);gap:32px;border-top:1px solid var(--rule);padding-top:40px}
-.how h3{color:var(--ink);font-size:15px;font-weight:700}
-.how p{margin-top:8px}
 .contact{margin-top:104px}
 .contact h2{color:var(--ink);font-weight:700;font-size:clamp(28px,4vw,44px);letter-spacing:-.02em;line-height:1.1}
 .contact a.mail{display:inline-block;margin-top:16px;font-size:19px;color:var(--ink)}
@@ -66,7 +63,7 @@ footer a{text-decoration:none}
 .case .next a{text-decoration:none;color:var(--ink)}
 
 @media (max-width:720px){
-  .grid,.how,.case .intro,.case .pair{grid-template-columns:1fr}
+  .grid,.case .intro,.case .pair{grid-template-columns:1fr}
   .lead{padding:56px 0 48px}
   .case figure.band{padding:20px}
   footer{flex-direction:column;gap:8px}
