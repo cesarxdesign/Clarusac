@@ -18,7 +18,7 @@ footer.solo{justify-content:center;align-items:center}
 
 /* ---------- home ---------- */
 .lead{padding:96px 0 80px;border-bottom:1px solid var(--rule)}
-.lead h1{color:var(--ink);font-weight:700;font-size:clamp(40px,7vw,84px);line-height:1.02;letter-spacing:-.025em;max-width:19ch;text-wrap:balance}
+.lead h1{color:var(--ink);font-weight:700;font-size:clamp(40px,7vw,84px);line-height:1.02;letter-spacing:-.025em;max-width:none;text-wrap:balance}
 .lead p{margin-top:28px;max-width:56ch;font-size:19px;line-height:1.55}
 .lead .latin{margin-top:18px;font-size:13px;color:var(--soft);letter-spacing:.04em}
 .label{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--soft)}
