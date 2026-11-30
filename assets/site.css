@@ -10,8 +10,8 @@ img{display:block;max-width:100%;height:auto}
 h1,h2,h3,p,ul{margin:0}
 .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
 header.top{display:flex;justify-content:space-between;align-items:center;padding:28px 0}
-header.top .logo{display:block;color:var(--ink);height:26px}
-header.top .logo svg{height:26px;width:auto;display:block}
+header.top .logo{display:block;color:var(--ink);height:18px}
+header.top .logo svg{height:18px;width:auto;display:block}
 header.top nav{display:flex;gap:28px;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
 header.top nav a{text-decoration:none;color:var(--soft)}
 header.top nav a:hover{color:var(--ink)}
