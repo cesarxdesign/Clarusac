@@ -14,7 +14,7 @@ header.top .logo{display:block;color:var(--ink);height:26px}
 header.top .logo svg{height:26px;width:auto;display:block}
 footer{border-top:1px solid var(--rule);margin-top:120px;padding:28px 0 48px;display:flex;justify-content:space-between;font-size:13px;color:var(--soft)}
 footer a{text-decoration:none}
-footer.solo{justify-content:center}
+footer.solo{justify-content:center;align-items:center}
 
 /* ---------- home ---------- */
 .lead{padding:96px 0 80px;border-bottom:1px solid var(--rule)}
