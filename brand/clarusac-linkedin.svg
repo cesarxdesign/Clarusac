@@ -1,0 +1,11 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='800' height='800'><defs>
+<radialGradient id='g' cx='89.11269837220809' cy='34.88730162779191' r='64' gradientUnits='userSpaceOnUse'><stop offset='0' stop-color='#FFFFFF' stop-opacity='0.95'/><stop offset='.3' stop-color='#FFFFFF' stop-opacity='0.38'/><stop offset='1' stop-color='#FFFFFF' stop-opacity='0'/></radialGradient>
+<linearGradient id='sw' x1='0' y1='0' x2='1' y2='1'><stop offset='.3' stop-color='#fff' stop-opacity='0'/><stop offset='.5' stop-color='#fff' stop-opacity='.18'/><stop offset='.7' stop-color='#fff' stop-opacity='0'/></linearGradient><radialGradient id='ray' cx='.5' cy='.5' r='.5'><stop offset='0' stop-color='#fff' stop-opacity='.95'/><stop offset='1' stop-color='#fff' stop-opacity='0'/></radialGradient>
+<radialGradient id='ghost' cx='.5' cy='.5' r='.5'><stop offset='0' stop-color='#fff' stop-opacity='.0'/><stop offset='.7' stop-color='#fff' stop-opacity='.22'/><stop offset='1' stop-color='#fff' stop-opacity='0'/></radialGradient></defs>
+<rect width='400' height='400' fill='#E6DFBF'/><rect width='400' height='400' fill='url(#sw)'/>
+<g transform='translate(200 200) scale(2.3) translate(-58 -66)'><circle cx='89.11269837220809' cy='34.88730162779191' r='64' fill='url(#g)'/><g transform='rotate(-45 58 66)'><path d='M91.71 94.28 A44 44 0 1 1 91.71 37.72' fill='none' stroke='#3C7B90' stroke-width='14' stroke-linecap='round'/><circle cx='102.00' cy='66' r='11' fill='#FFFFFF'/></g></g><circle cx='232.2' cy='167.8' r='10' fill='url(#ghost)' opacity='0.9'/><circle cx='196.4' cy='203.6' r='22' fill='url(#ghost)' opacity='0.8'/><circle cx='167.8' cy='232.2' r='9' fill='url(#ghost)' opacity='0.9'/><circle cx='142.7' cy='257.3' r='34' fill='url(#ghost)' opacity='0.6'/><g style='mix-blend-mode:screen'>
+<ellipse cx='271.6' cy='128.4' rx='150' ry='2.2' fill='url(#ray)'/>
+<ellipse cx='271.6' cy='128.4' rx='2.2' ry='110' fill='url(#ray)'/>
+<ellipse cx='271.6' cy='128.4' rx='70' ry='1.4' fill='url(#ray)' transform='rotate(45 271.6 128.4)'/>
+<ellipse cx='271.6' cy='128.4' rx='70' ry='1.4' fill='url(#ray)' transform='rotate(-45 271.6 128.4)'/>
+</g></svg>
