@@ -68,9 +68,14 @@ body{background:var(--bg);color:var(--body);font:400 18px/1.55 Inter,"Helvetica 
 /* Trust Wallet: screens are flat pictures with transparent corners */
 .tw-hero{padding-bottom:clamp(24px,4vw,56px)}
 .cs-row+.cs-row{margin-top:clamp(40px,6vw,72px)}
-/* dark screens on the dark panel: a 1px light outline that follows each screen's rounded corners, so its edge is clear */
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .cs-shot{filter:drop-shadow(1px 0 0 rgba(255,255,255,.26)) drop-shadow(-1px 0 0 rgba(255,255,255,.26)) drop-shadow(0 1px 0 rgba(255,255,255,.26)) drop-shadow(0 -1px 0 rgba(255,255,255,.26))}}
-:root[data-theme="dark"] .cs-shot{filter:drop-shadow(1px 0 0 rgba(255,255,255,.26)) drop-shadow(-1px 0 0 rgba(255,255,255,.26)) drop-shadow(0 1px 0 rgba(255,255,255,.26)) drop-shadow(0 -1px 0 rgba(255,255,255,.26))}
+@supports (color:color-mix(in srgb,red,blue)){
+:root{--bg:color-mix(in srgb,#1c7a4a 3%,#ffffff);--panel:color-mix(in srgb,#1c7a4a 7%,#efeeeb);--rule:color-mix(in srgb,#1c7a4a 12%,#dfddd8)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:color-mix(in srgb,#1c7a4a 4%,#121211);--panel:color-mix(in srgb,#1c7a4a 8%,#1d1c1b);--rule:color-mix(in srgb,#1c7a4a 14%,#2c2b29)}}
+:root[data-theme="dark"]{--bg:color-mix(in srgb,#1c7a4a 4%,#121211);--panel:color-mix(in srgb,#1c7a4a 8%,#1d1c1b);--rule:color-mix(in srgb,#1c7a4a 14%,#2c2b29)}
+:root[data-theme="light"]{--bg:color-mix(in srgb,#1c7a4a 3%,#ffffff);--panel:color-mix(in srgb,#1c7a4a 7%,#efeeeb);--rule:color-mix(in srgb,#1c7a4a 12%,#dfddd8)}
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#090c0a;--panel:#0c120f;--rule:#1b2620}}
+:root[data-theme="dark"]{--bg:#090c0a;--panel:#0c120f;--rule:#1b2620}
 
 .cs{padding-top:28px}
 .cs-site{padding-bottom:clamp(48px,8vw,104px)}
@@ -80,12 +85,6 @@ body{background:var(--bg);color:var(--body);font:400 18px/1.55 Inter,"Helvetica 
 .cs-foot a{color:var(--ink);text-decoration:none}
 .cs-foot a:last-child{text-align:right}
 .cs-foot span{font-size:13px;color:var(--soft)}
-@supports (color:color-mix(in srgb,red,blue)){
-:root{--bg:color-mix(in srgb,#48ff91 3%,#ffffff);--panel:color-mix(in srgb,#48ff91 7%,#efeeeb);--rule:color-mix(in srgb,#48ff91 12%,#dfddd8)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:color-mix(in srgb,#48ff91 4%,#121211);--panel:color-mix(in srgb,#48ff91 8%,#1d1c1b);--rule:color-mix(in srgb,#48ff91 14%,#2c2b29)}}
-:root[data-theme="dark"]{--bg:color-mix(in srgb,#48ff91 4%,#121211);--panel:color-mix(in srgb,#48ff91 8%,#1d1c1b);--rule:color-mix(in srgb,#48ff91 14%,#2c2b29)}
-:root[data-theme="light"]{--bg:color-mix(in srgb,#48ff91 3%,#ffffff);--panel:color-mix(in srgb,#48ff91 7%,#efeeeb);--rule:color-mix(in srgb,#48ff91 12%,#dfddd8)}
-}
 </style>
 </head><body>
 <div class="cs">
