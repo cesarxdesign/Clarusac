@@ -1933,6 +1933,12 @@ body{background:var(--bg);color:var(--body);font:400 18px/1.55 Inter,"Helvetica 
 .cs-foot a{color:var(--ink);text-decoration:none}
 .cs-foot a:last-child{text-align:right}
 .cs-foot span{font-size:13px;color:var(--soft)}
+@supports (color:color-mix(in srgb,red,blue)){
+:root{--bg:color-mix(in srgb,#5cd6d6 3%,#ffffff);--panel:color-mix(in srgb,#5cd6d6 7%,#efeeeb);--rule:color-mix(in srgb,#5cd6d6 12%,#dfddd8)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:color-mix(in srgb,#5cd6d6 4%,#121211);--panel:color-mix(in srgb,#5cd6d6 8%,#1d1c1b);--rule:color-mix(in srgb,#5cd6d6 14%,#2c2b29)}}
+:root[data-theme="dark"]{--bg:color-mix(in srgb,#5cd6d6 4%,#121211);--panel:color-mix(in srgb,#5cd6d6 8%,#1d1c1b);--rule:color-mix(in srgb,#5cd6d6 14%,#2c2b29)}
+:root[data-theme="light"]{--bg:color-mix(in srgb,#5cd6d6 3%,#ffffff);--panel:color-mix(in srgb,#5cd6d6 7%,#efeeeb);--rule:color-mix(in srgb,#5cd6d6 12%,#dfddd8)}
+}
 </style>
 </head><body>
 <div class="cs">
