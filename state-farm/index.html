@@ -1815,6 +1815,8 @@ body{background:var(--bg);color:var(--body);font:400 18px/1.55 Inter,"Helvetica 
 /* a Figma layer at true size, scaled to its box by the script at the end */
 .cs-scr{position:relative;width:100%;margin-inline:auto;overflow:hidden}
 .cs-in{position:absolute;left:0;top:0;transform-origin:0 0;background:var(--panel);text-align:left;line-height:1.5}
+/* no outer stroke on the screens (his call 2026-12-01): the frames' own borders go transparent */
+.cs-in [data-node-id="68:16962"],.cs-in [data-node-id="68:17020"],.cs-in [data-node-id="68:17070"],.cs-in [data-node-id="68:17120"],.cs-in [data-node-id="68:15236"],.cs-in [data-node-id="68:15262"],.cs-in [data-node-id="68:15380"],.cs-in [data-node-id="68:15163"],.cs-in [data-node-id="68:15165"]{border-color:transparent}
 .cs-row{display:grid;gap:clamp(20px,3vw,40px) clamp(16px,2.4vw,32px)}
 .cs-3{grid-template-columns:repeat(3,1fr);max-width:1020px;margin-inline:auto}
 .cs-4{grid-template-columns:repeat(4,1fr)}
