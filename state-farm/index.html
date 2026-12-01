@@ -1800,7 +1800,7 @@ body{background:var(--bg);color:var(--body);font:400 18px/1.55 Inter,"Helvetica 
 .cs{max-width:1328px;margin:0 auto;padding-block:clamp(48px,9vw,120px) clamp(72px,10vw,140px);padding-left:max(clamp(20px,5vw,64px),env(safe-area-inset-left,0px));padding-right:max(clamp(20px,5vw,64px),env(safe-area-inset-right,0px))}
 .cs h1,.cs h2{font-family:"Inter Tight",Inter,"Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:600;color:var(--ink);text-wrap:balance}
 .cs h1{font-size:clamp(38px,6.4vw,88px);line-height:1.03;letter-spacing:-.022em;max-width:17ch}
-.cs-lede{margin-top:clamp(24px,3vw,40px);max-width:38ch;font-size:clamp(20px,2vw,26px);line-height:1.4;color:var(--ink)}
+.cs-lede{margin-top:clamp(24px,3vw,40px);font-size:clamp(20px,2vw,26px);line-height:1.4;color:var(--ink)}
 .cs-facts{margin-top:clamp(40px,6vw,80px);display:grid;grid-template-columns:repeat(4,1fr);gap:0 32px;border-top:1px solid var(--rule)}
 .cs-facts div{padding-top:16px}
 .cs-facts dt{font-size:14px;color:var(--soft)}
@@ -1817,6 +1817,9 @@ body{background:var(--bg);color:var(--body);font:400 18px/1.55 Inter,"Helvetica 
 .cs-in{position:absolute;left:0;top:0;transform-origin:0 0;background:var(--panel);text-align:left;line-height:1.5}
 /* no outer stroke on the screens (his call 2026-12-01): the frames' own borders go transparent */
 .cs-in [data-node-id="68:16962"],.cs-in [data-node-id="68:17020"],.cs-in [data-node-id="68:17070"],.cs-in [data-node-id="68:17120"],.cs-in [data-node-id="68:15236"],.cs-in [data-node-id="68:15262"],.cs-in [data-node-id="68:15380"],.cs-in [data-node-id="68:15163"],.cs-in [data-node-id="68:15165"]{border-color:transparent}
+/* a light shadow under each screen (his call 2026-12-01): code sprites that know their corner radius, and pictures */
+.cs-sh{box-shadow:0 12px 30px rgba(0,0,0,.09),0 2px 6px rgba(0,0,0,.05)}
+.cs-shot{filter:drop-shadow(0 10px 20px rgba(0,0,0,.10)) drop-shadow(0 2px 4px rgba(0,0,0,.05))}
 .cs-row{display:grid;gap:clamp(20px,3vw,40px) clamp(16px,2.4vw,32px)}
 .cs-3{grid-template-columns:repeat(3,1fr);max-width:1020px;margin-inline:auto}
 .cs-4{grid-template-columns:repeat(4,1fr)}
@@ -2344,7 +2347,7 @@ body{background:var(--bg);color:var(--body);font:400 18px/1.55 Inter,"Helvetica 
 <section>
 <div class="cs-text"><h2>The brief was one screenshot.</h2><div><p>There was a short written brief, a loose account of who used the app and what for, and a deadline. The only view of the product itself was this screen, mocked up with placeholder data.</p><p>So the screenshot became the specification. We labelled everything on it, 21 properties in all, and every later design had to cover them.</p></div></div>
 <div class="cs-panel cs-brief">
-  <div class="cs-scr" role="img" aria-label="The original app screen" data-w="375" style="aspect-ratio:375/812;max-width:300px;"><div class="cs-in" style="width:375px;height:812px"><div style="position:absolute;left:-1041px;top:-192.5px;width:1920px;height:1100px"><div class="-translate-x-1/2 -translate-y-1/2 absolute contents left-[calc(50%+268.5px)] top-[calc(50%+48.5px)]" data-name="phone" data-node-id="68:15162">
+  <div class="cs-scr cs-sh" role="img" aria-label="The original app screen" data-w="375" style="aspect-ratio:375/812;max-width:300px;border-radius:8.533% 8.533% 8.533% 8.533% / 3.941% 3.941% 3.941% 3.941%;"><div class="cs-in" style="width:375px;height:812px"><div style="position:absolute;left:-1041px;top:-192.5px;width:1920px;height:1100px"><div class="-translate-x-1/2 -translate-y-1/2 absolute contents left-[calc(50%+268.5px)] top-[calc(50%+48.5px)]" data-name="phone" data-node-id="68:15162">
     <div class="-translate-x-1/2 -translate-y-1/2 absolute border-2 border-[#969696] border-solid h-[812px] left-[calc(50%+268.5px)] rounded-[32px] top-[calc(50%+48.5px)] w-[375px]" data-name="7" data-node-id="68:15163">
      <img class="absolute inset-0 max-w-none object-bottom opacity-80 pointer-events-none rounded-[32px] size-full" alt="" src="img/7.webp">
     </div>
@@ -2367,7 +2370,7 @@ body{background:var(--bg);color:var(--body);font:400 18px/1.55 Inter,"Helvetica 
 <section>
 <div class="cs-text"><h2>Three passes, from boxes to an interface.</h2><div><p>Layout and interface moved forward together, and both stayed loose so either could still change. Each pass settled a few more decisions.</p></div></div>
 <div class="cs-panel">
-<div class="cs-row cs-3"><figure><div class="cs-scr" role="img" aria-label="First pass: grey boxes" data-w="314.039" style="aspect-ratio:314.039/680;max-width:314.039px;"><div class="cs-in" style="width:314.039px;height:680px"><div class="bg-white border-2 border-black border-solid h-[680px] overflow-clip relative rounded-[8px] shrink-0 w-[314.039px]" data-name="iPhone 11 Pro / X - 2" data-node-id="68:15236">
+<div class="cs-row cs-3"><figure><div class="cs-scr cs-sh" role="img" aria-label="First pass: grey boxes" data-w="314.039" style="aspect-ratio:314.039/680;max-width:314.039px;border-radius:2.547% 2.547% 2.547% 2.547% / 1.176% 1.176% 1.176% 1.176%;"><div class="cs-in" style="width:314.039px;height:680px"><div class="bg-white border-2 border-black border-solid h-[680px] overflow-clip relative rounded-[8px] shrink-0 w-[314.039px]" data-name="iPhone 11 Pro / X - 2" data-node-id="68:15236">
     <div class="absolute bg-[#d8d8d8] h-[30.985px] left-[13.91px] top-[154.6px] w-[282.217px]" data-node-id="68:15237"></div>
     <div class="absolute left-[18.94px] size-[20.936px] top-[159.63px]" data-node-id="68:15238">
      <div class="absolute inset-[0_2.45%_9.55%_2.45%]">
@@ -2419,7 +2422,7 @@ body{background:var(--bg);color:var(--body);font:400 18px/1.55 Inter,"Helvetica 
     <div class="absolute left-[5.54px] mix-blend-multiply size-[46.059px] top-[-5.35px]" data-name="460x0w-5" data-node-id="68:15261">
      <img class="absolute inset-0 max-w-none object-cover pointer-events-none size-full" alt="" src="img/460-x-0-w-5.webp">
     </div>
-   </div></div></div><figcaption><b>1</b> Menu bar, list, favorites and row actions.</figcaption></figure><figure><div class="cs-scr" role="img" aria-label="Second pass: player and grouped list" data-w="314.039" style="aspect-ratio:314.039/680;max-width:314.039px;"><div class="cs-in" style="width:314.039px;height:680px"><div class="bg-white border-2 border-black border-solid h-[680px] overflow-clip relative rounded-[8px] shrink-0 w-[314.039px]" data-name="iPhone 11 Pro / X - 6" data-node-id="68:15262">
+   </div></div></div><figcaption><b>1</b> Menu bar, list, favorites and row actions.</figcaption></figure><figure><div class="cs-scr cs-sh" role="img" aria-label="Second pass: player and grouped list" data-w="314.039" style="aspect-ratio:314.039/680;max-width:314.039px;border-radius:2.547% 2.547% 2.547% 2.547% / 1.176% 1.176% 1.176% 1.176%;"><div class="cs-in" style="width:314.039px;height:680px"><div class="bg-white border-2 border-black border-solid h-[680px] overflow-clip relative rounded-[8px] shrink-0 w-[314.039px]" data-name="iPhone 11 Pro / X - 6" data-node-id="68:15262">
     <div class="absolute bg-[#d8d8d8] h-[30.985px] left-[13.91px] top-[282.73px] w-[282.217px]" data-node-id="68:15263"></div>
     <div class="absolute left-[18.94px] size-[20.936px] top-[287.75px]" data-node-id="68:15264">
      <div class="absolute inset-[0_2.45%_9.55%_2.45%]">
@@ -2571,7 +2574,7 @@ body{background:var(--bg);color:var(--body);font:400 18px/1.55 Inter,"Helvetica 
     <div class="absolute h-[15.074px] left-[285.24px] top-[327.95px] w-[3.35px]" data-name="Vector" data-node-id="68:15379">
      <img class="absolute block inset-0 max-w-none size-full" alt="" src="data:image/svg+xml;base64,PHN2ZyBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJub25lIiBvdmVyZmxvdz0idmlzaWJsZSIgc3R5bGU9ImRpc3BsYXk6IGJsb2NrOyIgd2lkdGg9IjMuMzQ5NzUiIGhlaWdodD0iMTUuMDczOSIgdmlld0JveD0iMCAwIDMuMzQ5NzUgMTUuMDczOSIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGcgaWQ9IlZlY3RvciI+CjxwYXRoIGQ9Ik0zLjM0OTc1IDEuNjc0ODhDMy4zNDk3NSAyLjU5OTg5IDIuNTk5ODkgMy4zNDk3NSAxLjY3NDg4IDMuMzQ5NzVDMC43NDk4NjggMy4zNDk3NSAwIDIuNTk5ODkgMCAxLjY3NDg4QzAgMC43NDk4NjggMC43NDk4NjggMCAxLjY3NDg4IDBDMi41OTk4OSAwIDMuMzQ5NzUgMC43NDk4NjggMy4zNDk3NSAxLjY3NDg4WiIgZmlsbD0iIzZGNkY2RiIvPgo8cGF0aCBkPSJNMy4zNDk3NSA3LjUzNjk1QzMuMzQ5NzUgOC40NjE5NiAyLjU5OTg5IDkuMjExODIgMS42NzQ4OCA5LjIxMTgyQzAuNzQ5ODY4IDkuMjExODIgMCA4LjQ2MTk2IDAgNy41MzY5NUMwIDYuNjExOTQgMC43NDk4NjggNS44NjIwNyAxLjY3NDg4IDUuODYyMDdDMi41OTk4OSA1Ljg2MjA3IDMuMzQ5NzUgNi42MTE5NCAzLjM0OTc1IDcuNTM2OTVaIiBmaWxsPSIjNkY2RjZGIi8+CjxwYXRoIGQ9Ik0zLjM0OTc1IDEzLjM5OUMzLjM0OTc1IDE0LjMyNCAyLjU5OTg5IDE1LjA3MzkgMS42NzQ4OCAxNS4wNzM5QzAuNzQ5ODY4IDE1LjA3MzkgMCAxNC4zMjQgMCAxMy4zOTlDMCAxMi40NzQgMC43NDk4NjggMTEuNzI0MSAxLjY3NDg4IDExLjcyNDFDMi41OTk4OSAxMS43MjQxIDMuMzQ5NzUgMTIuNDc0IDMuMzQ5NzUgMTMuMzk5WiIgZmlsbD0iIzZGNkY2RiIvPgo8L2c+Cjwvc3ZnPgo=">
     </div>
-   </div></div></div><figcaption><b>2</b> The player and its actions. Messages grouped by caller.</figcaption></figure><figure><div class="cs-scr" role="img" aria-label="Third pass: first interface" data-w="314.039" style="aspect-ratio:314.039/680;max-width:314.039px;"><div class="cs-in" style="width:314.039px;height:680px"><div class="bg-white border-2 border-black border-solid h-[680px] overflow-clip relative rounded-[8px] shrink-0 w-[314.039px]" data-name="iPhone 11 Pro / X - 7" data-node-id="68:15380">
+   </div></div></div><figcaption><b>2</b> The player and its actions. Messages grouped by caller.</figcaption></figure><figure><div class="cs-scr cs-sh" role="img" aria-label="Third pass: first interface" data-w="314.039" style="aspect-ratio:314.039/680;max-width:314.039px;border-radius:2.547% 2.547% 2.547% 2.547% / 1.176% 1.176% 1.176% 1.176%;"><div class="cs-in" style="width:314.039px;height:680px"><div class="bg-white border-2 border-black border-solid h-[680px] overflow-clip relative rounded-[8px] shrink-0 w-[314.039px]" data-name="iPhone 11 Pro / X - 7" data-node-id="68:15380">
     <div class="absolute h-[163.3px] left-[-2px] top-[123.62px] w-[314.039px]" data-name="COMP / PLAYER" data-node-id="68:15381">
      <div class="absolute bg-[#f6f6f6] h-[150.739px] left-0 top-0 w-[314.039px]" data-node-id="I68:15381;2206:16635"></div>
      <div class="absolute bg-white h-[55.271px] left-[8.37px] overflow-clip rounded-[5.025px] top-[48.57px] w-[297.291px]" data-node-id="I68:15381;2206:16636">
@@ -2872,7 +2875,7 @@ body{background:var(--bg);color:var(--body);font:400 18px/1.55 Inter,"Helvetica 
 <section>
 <div class="cs-text"><h2>Listening is the job, so the player stays on screen.</h2><div><p>In the old app the audio opened inside a row. In the new one the player is docked under the list, and everything an agent does with a message happens there: listen, jump back, speed up, call, write a note, record one, set a reminder.</p></div></div>
 <div class="cs-panel">
-<div class="cs-row cs-4 cs-end"><figure><div class="cs-scr" role="img" aria-label="Player" data-w="375" style="aspect-ratio:375/252;max-width:375px;"><div class="cs-in" style="width:375px;height:252px"><div class="content-stretch flex flex-col items-start overflow-clip relative rounded-bl-[16px] rounded-br-[16px] shrink-0" data-node-id="68:16923">
+<div class="cs-row cs-4 cs-end"><figure><div class="cs-scr cs-sh" role="img" aria-label="Player" data-w="375" style="aspect-ratio:375/252;max-width:375px;border-radius:0.000% 0.000% 4.267% 4.267% / 0.000% 0.000% 6.349% 6.349%;"><div class="cs-in" style="width:375px;height:252px"><div class="content-stretch flex flex-col items-start overflow-clip relative rounded-bl-[16px] rounded-br-[16px] shrink-0" data-node-id="68:16923">
      <div class="h-[182px] relative shrink-0 w-[375px]" data-name="player / player" data-node-id="68:16924" style="background-image:linear-gradient(180deg, rgba(234, 234, 234, 0) 0%, rgb(234, 234, 234) 100%), linear-gradient(90deg, rgb(200, 200, 200) 0%, rgb(200, 200, 200) 100%)">
       <div class="absolute h-[40px] left-[10px] top-[10px] w-[355px]" data-name="player / comp / head" data-node-id="I68:16924;13:1038">
        <div class="absolute bg-white content-stretch flex gap-[4px] h-[40px] items-center justify-center left-[274px] p-[6px] rounded-[6px] top-0" data-name="comp / button / label-right" data-node-id="I68:16924;13:1038;13:5390">
@@ -2972,7 +2975,7 @@ body{background:var(--bg);color:var(--body);font:400 18px/1.55 Inter,"Helvetica 
       <div class="absolute bg-[#eaeaea] inset-0" data-node-id="4:13271"></div>
      </div>
      <div class="-translate-x-1/2 absolute bg-black bottom-[8px] h-[5px] left-[calc(50%+0.5px)] rounded-[100px] w-[134px]" data-name="Home Indicator" data-node-id="68:16926"></div>
-    </div></div></div><figcaption><b>Jump back 15 s or 5 s.</b> Catches the last word without losing your place.</figcaption></figure><figure><div class="cs-scr" role="img" aria-label="Player recording a voice note" data-w="375" style="aspect-ratio:375/360;max-width:375px;"><div class="cs-in" style="width:375px;height:360px"><div class="content-stretch flex flex-col items-start overflow-clip relative rounded-bl-[16px] rounded-br-[16px] shrink-0" data-node-id="68:16931">
+    </div></div></div><figcaption><b>Jump back 15 s or 5 s.</b> Catches the last word without losing your place.</figcaption></figure><figure><div class="cs-scr cs-sh" role="img" aria-label="Player recording a voice note" data-w="375" style="aspect-ratio:375/360;max-width:375px;border-radius:0.000% 0.000% 4.267% 4.267% / 0.000% 0.000% 4.444% 4.444%;"><div class="cs-in" style="width:375px;height:360px"><div class="content-stretch flex flex-col items-start overflow-clip relative rounded-bl-[16px] rounded-br-[16px] shrink-0" data-node-id="68:16931">
      <div class="h-[182px] relative shrink-0 w-[375px]" data-name="player / player" data-node-id="68:16932" style="background-image:linear-gradient(180deg, rgba(234, 234, 234, 0) 0%, rgb(234, 234, 234) 100%), linear-gradient(90deg, rgb(200, 200, 200) 0%, rgb(200, 200, 200) 100%)">
       <div class="absolute h-[40px] left-[10px] top-[10px] w-[355px]" data-name="player / comp / head" data-node-id="I68:16932;13:1038">
        <div class="absolute bg-white content-stretch flex gap-[4px] h-[40px] items-center justify-center left-[274px] p-[6px] rounded-[6px] top-0" data-name="comp / button / label-right" data-node-id="I68:16932;13:1038;13:5390">
@@ -3088,7 +3091,7 @@ body{background:var(--bg);color:var(--body);font:400 18px/1.55 Inter,"Helvetica 
       </div>
      </div>
      <div class="-translate-x-1/2 absolute bg-black bottom-[8px] h-[5px] left-[calc(50%+0.5px)] rounded-[100px] w-[134px]" data-name="Home Indicator" data-node-id="68:16935"></div>
-    </div></div></div><figcaption><b>Voice notes.</b> Recorded straight after listening.</figcaption></figure><figure><div class="cs-scr" role="img" aria-label="Player setting a reminder" data-w="375" style="aspect-ratio:375/551;max-width:375px;"><div class="cs-in" style="width:375px;height:551px"><div class="content-stretch flex flex-col items-start overflow-clip relative rounded-bl-[16px] rounded-br-[16px] shrink-0" data-node-id="68:16940">
+    </div></div></div><figcaption><b>Voice notes.</b> Recorded straight after listening.</figcaption></figure><figure><div class="cs-scr cs-sh" role="img" aria-label="Player setting a reminder" data-w="375" style="aspect-ratio:375/551;max-width:375px;border-radius:0.000% 0.000% 4.267% 4.267% / 0.000% 0.000% 2.904% 2.904%;"><div class="cs-in" style="width:375px;height:551px"><div class="content-stretch flex flex-col items-start overflow-clip relative rounded-bl-[16px] rounded-br-[16px] shrink-0" data-node-id="68:16940">
      <div class="h-[182px] relative shrink-0 w-[375px]" data-name="player / player" data-node-id="68:16941" style="background-image:linear-gradient(180deg, rgba(234, 234, 234, 0) 0%, rgb(234, 234, 234) 100%), linear-gradient(90deg, rgb(200, 200, 200) 0%, rgb(200, 200, 200) 100%)">
       <div class="absolute h-[40px] left-[10px] top-[10px] w-[355px]" data-name="player / comp / head" data-node-id="I68:16941;13:1038">
        <div class="absolute bg-white content-stretch flex gap-[4px] h-[40px] items-center justify-center left-[274px] p-[6px] rounded-[6px] top-0" data-name="comp / button / label-right" data-node-id="I68:16941;13:1038;13:5390">
@@ -3222,7 +3225,7 @@ body{background:var(--bg);color:var(--body);font:400 18px/1.55 Inter,"Helvetica 
       </div>
      </div>
      <div class="-translate-x-1/2 absolute bg-black bottom-[8px] h-[5px] left-[calc(50%+0.5px)] rounded-[100px] w-[134px]" data-name="Home Indicator" data-node-id="68:16944"></div>
-    </div></div></div><figcaption><b>Reminders.</b> For messages that can’t be handled yet.</figcaption></figure><figure><div class="cs-scr" role="img" aria-label="Player with a typed note and keyboard" data-w="375" style="aspect-ratio:375/629;max-width:375px;"><div class="cs-in" style="width:375px;height:629px"><div class="content-stretch flex flex-col items-start overflow-clip relative rounded-bl-[16px] rounded-br-[16px] shrink-0" data-node-id="68:16949">
+    </div></div></div><figcaption><b>Reminders.</b> For messages that can’t be handled yet.</figcaption></figure><figure><div class="cs-scr cs-sh" role="img" aria-label="Player with a typed note and keyboard" data-w="375" style="aspect-ratio:375/629;max-width:375px;border-radius:0.000% 0.000% 4.267% 4.267% / 0.000% 0.000% 2.544% 2.544%;"><div class="cs-in" style="width:375px;height:629px"><div class="content-stretch flex flex-col items-start overflow-clip relative rounded-bl-[16px] rounded-br-[16px] shrink-0" data-node-id="68:16949">
      <div class="h-[182px] relative shrink-0 w-[375px]" data-name="player / player" data-node-id="68:16950" style="background-image:linear-gradient(180deg, rgba(234, 234, 234, 0) 0%, rgb(234, 234, 234) 100%), linear-gradient(90deg, rgb(200, 200, 200) 0%, rgb(200, 200, 200) 100%)">
       <div class="absolute h-[40px] left-[10px] top-[10px] w-[355px]" data-name="player / comp / head" data-node-id="I68:16950;13:1038">
        <div class="absolute bg-white content-stretch flex gap-[4px] h-[40px] items-center justify-center left-[274px] p-[6px] rounded-[6px] top-0" data-name="comp / button / label-right" data-node-id="I68:16950;13:1038;13:5390">
@@ -3486,7 +3489,7 @@ body{background:var(--bg);color:var(--body);font:400 18px/1.55 Inter,"Helvetica 
 <section>
 <div class="cs-text"><h2>One list, grouped by caller.</h2><div><p>Each caller appears once, number first, with one button to call back. Every voicemail under it is a single line: day, time, length.</p><p>A red dot marks the unread, a star keeps the important, and a line under a message shows which agent played it, and when.</p></div></div>
 <div class="cs-panel">
-<div class="cs-row cs-4"><figure><div class="cs-scr" role="img" aria-label="Filter screen" data-w="375" style="aspect-ratio:375/812;max-width:375px;"><div class="cs-in" style="width:375px;height:812px"><div class="bg-[#f1f1f1] border-2 border-black border-solid h-[812px] overflow-clip relative rounded-[24px] shrink-0 w-[375px]" data-name="SF-C app" data-node-id="68:16962">
+<div class="cs-row cs-4"><figure><div class="cs-scr cs-sh" role="img" aria-label="Filter screen" data-w="375" style="aspect-ratio:375/812;max-width:375px;border-radius:6.400% 6.400% 6.400% 6.400% / 2.956% 2.956% 2.956% 2.956%;"><div class="cs-in" style="width:375px;height:812px"><div class="bg-[#f1f1f1] border-2 border-black border-solid h-[812px] overflow-clip relative rounded-[24px] shrink-0 w-[375px]" data-name="SF-C app" data-node-id="68:16962">
     <div class="absolute h-[674px] left-[-2px] top-[136px] w-[375px]" data-name="scroll-area" data-node-id="68:16963">
      <div class="absolute content-stretch flex flex-col gap-[6px] items-center left-0 pt-[12px] top-0" data-name="list.spacing(6)" data-node-id="68:16964">
       <div class="content-stretch flex flex-col items-start relative shrink-0" data-node-id="68:16965">
@@ -4050,7 +4053,7 @@ body{background:var(--bg);color:var(--body);font:400 18px/1.55 Inter,"Helvetica 
       <p class="-translate-x-1/2 wbw absolute font-['SF_Pro_Text:Semibold'] left-[48px] not-italic text-[15px] text-black text-center top-[14.33px] tracking-[-0.3px] w-[54px] leading-[18px]" data-node-id="68:17019"><span class="tt-[-0.3px]">9:41</span></p>
      </div>
     </div>
-   </div></div></div><figcaption>Filter by caller, by number, or between two dates.</figcaption></figure><figure><div class="cs-scr" role="img" aria-label="Unread messages" data-w="375" style="aspect-ratio:375/812;max-width:375px;"><div class="cs-in" style="width:375px;height:812px"><div class="bg-[#f1f1f1] border-2 border-black border-solid h-[812px] overflow-clip relative rounded-[24px] shrink-0 w-[375px]" data-name="SF-C app" data-node-id="68:17020">
+   </div></div></div><figcaption>Filter by caller, by number, or between two dates.</figcaption></figure><figure><div class="cs-scr cs-sh" role="img" aria-label="Unread messages" data-w="375" style="aspect-ratio:375/812;max-width:375px;border-radius:6.400% 6.400% 6.400% 6.400% / 2.956% 2.956% 2.956% 2.956%;"><div class="cs-in" style="width:375px;height:812px"><div class="bg-[#f1f1f1] border-2 border-black border-solid h-[812px] overflow-clip relative rounded-[24px] shrink-0 w-[375px]" data-name="SF-C app" data-node-id="68:17020">
     <div class="absolute bottom-[174px] h-[498px] left-[-2px] w-[375px]" data-name="scroll-area" data-node-id="68:17021">
      <div class="absolute content-stretch flex flex-col gap-[6px] items-center left-0 pt-[12px] top-0" data-name="list.spacing(6)" data-node-id="68:17022">
       <div class="wbw content-stretch flex gap-[6px] justify-center not-italic pb-[8px] relative shrink-0 text-[#dd0202] text-center whitespace-nowrap items-start" data-name="filter" data-node-id="68:17023">
@@ -4326,7 +4329,7 @@ body{background:var(--bg);color:var(--body);font:400 18px/1.55 Inter,"Helvetica 
      </div>
      <div class="-translate-x-1/2 absolute bg-[#fc2929] bottom-0 h-[2px] left-[calc(50%-153.5px)] w-[40px]" data-name="headerActive" data-node-id="I68:17069;1:23289"></div>
     </div>
-   </div></div></div><figcaption>Unread only.</figcaption></figure><figure><div class="cs-scr" role="img" aria-label="List with the player" data-w="375" style="aspect-ratio:375/812;max-width:375px;"><div class="cs-in" style="width:375px;height:812px"><div class="bg-[#f1f1f1] border-2 border-black border-solid h-[812px] overflow-clip relative rounded-[24px] shrink-0 w-[375px]" data-name="SF-C app" data-node-id="68:17070">
+   </div></div></div><figcaption>Unread only.</figcaption></figure><figure><div class="cs-scr cs-sh" role="img" aria-label="List with the player" data-w="375" style="aspect-ratio:375/812;max-width:375px;border-radius:6.400% 6.400% 6.400% 6.400% / 2.956% 2.956% 2.956% 2.956%;"><div class="cs-in" style="width:375px;height:812px"><div class="bg-[#f1f1f1] border-2 border-black border-solid h-[812px] overflow-clip relative rounded-[24px] shrink-0 w-[375px]" data-name="SF-C app" data-node-id="68:17070">
     <div class="absolute h-[498px] left-[-2px] top-[90px] w-[375px]" data-name="scroll-area" data-node-id="68:17071">
      <div class="absolute content-stretch flex flex-col gap-[6px] items-center left-0 pt-[12px] top-0" data-name="list.spacing(6)" data-node-id="68:17072">
       <div class="content-stretch flex flex-col items-start relative shrink-0" data-node-id="68:17073">
@@ -4927,7 +4930,7 @@ body{background:var(--bg);color:var(--body);font:400 18px/1.55 Inter,"Helvetica 
       <p class="-translate-x-1/2 wbw absolute font-['SF_Pro_Text:Semibold'] left-[48px] not-italic text-[15px] text-black text-center top-[14.33px] tracking-[-0.3px] w-[54px] leading-[18px]" data-node-id="68:17119"><span class="tt-[-0.3px]">9:41</span></p>
      </div>
     </div>
-   </div></div></div><figcaption>The list, with the player docked.</figcaption></figure><figure><div class="cs-scr" role="img" aria-label="Menu" data-w="375" style="aspect-ratio:375/812;max-width:375px;"><div class="cs-in" style="width:375px;height:812px"><div class="bg-[#f1f1f1] border-2 border-black border-solid h-[812px] overflow-clip relative rounded-[24px] shrink-0 w-[375px]" data-name="SF-C app" data-node-id="68:17120">
+   </div></div></div><figcaption>The list, with the player docked.</figcaption></figure><figure><div class="cs-scr cs-sh" role="img" aria-label="Menu" data-w="375" style="aspect-ratio:375/812;max-width:375px;border-radius:6.400% 6.400% 6.400% 6.400% / 2.956% 2.956% 2.956% 2.956%;"><div class="cs-in" style="width:375px;height:812px"><div class="bg-[#f1f1f1] border-2 border-black border-solid h-[812px] overflow-clip relative rounded-[24px] shrink-0 w-[375px]" data-name="SF-C app" data-node-id="68:17120">
     <div class="absolute h-[674px] left-[-2px] top-[136px] w-[375px]" data-name="scroll-area" data-node-id="68:17121">
      <div class="absolute content-stretch flex flex-col gap-[6px] items-center left-0 pt-[12px] top-0" data-name="list.spacing(6)" data-node-id="68:17122">
       <div class="content-stretch flex flex-col items-start relative shrink-0" data-node-id="68:17123">

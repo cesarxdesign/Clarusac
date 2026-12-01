@@ -17,7 +17,7 @@ body{background:var(--bg);color:var(--body);font:400 18px/1.55 Inter,"Helvetica 
 .cs{max-width:1328px;margin:0 auto;padding-block:clamp(48px,9vw,120px) clamp(72px,10vw,140px);padding-left:max(clamp(20px,5vw,64px),env(safe-area-inset-left,0px));padding-right:max(clamp(20px,5vw,64px),env(safe-area-inset-right,0px))}
 .cs h1,.cs h2{font-family:"Inter Tight",Inter,"Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:600;color:var(--ink);text-wrap:balance}
 .cs h1{font-size:clamp(38px,6.4vw,88px);line-height:1.03;letter-spacing:-.022em;max-width:17ch}
-.cs-lede{margin-top:clamp(24px,3vw,40px);max-width:38ch;font-size:clamp(20px,2vw,26px);line-height:1.4;color:var(--ink)}
+.cs-lede{margin-top:clamp(24px,3vw,40px);font-size:clamp(20px,2vw,26px);line-height:1.4;color:var(--ink)}
 .cs-facts{margin-top:clamp(40px,6vw,80px);display:grid;grid-template-columns:repeat(4,1fr);gap:0 32px;border-top:1px solid var(--rule)}
 .cs-facts div{padding-top:16px}
 .cs-facts dt{font-size:14px;color:var(--soft)}
@@ -59,6 +59,9 @@ body{background:var(--bg);color:var(--body);font:400 18px/1.55 Inter,"Helvetica 
   .cs-3{gap:12px}
   .cs-3 figcaption{font-size:12px}
 }
+/* a light shadow under each screen (his call 2026-12-01): code sprites that know their corner radius, and pictures */
+.cs-sh{box-shadow:0 12px 30px rgba(0,0,0,.09),0 2px 6px rgba(0,0,0,.05)}
+.cs-shot{filter:drop-shadow(0 10px 20px rgba(0,0,0,.10)) drop-shadow(0 2px 4px rgba(0,0,0,.05))}
 /* plain images (screens that are pictures, not code) */
 .cs-shot{display:block;width:100%;height:auto;margin-inline:auto}
 .cs-2{grid-template-columns:repeat(2,1fr)}
