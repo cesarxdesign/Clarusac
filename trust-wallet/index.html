@@ -68,17 +68,18 @@ body{background:var(--bg);color:var(--body);font:400 18px/1.55 Inter,"Helvetica 
 /* Trust Wallet: screens are flat pictures with transparent corners */
 .tw-hero{padding-bottom:clamp(24px,4vw,56px)}
 .cs-row+.cs-row{margin-top:clamp(40px,6vw,72px)}
-/* dark screens on the dark panel: a hairline so each screen keeps its edge */
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .cs-shot{filter:drop-shadow(0 0 .6px rgba(255,255,255,.4))}}
-:root[data-theme="dark"] .cs-shot{filter:drop-shadow(0 0 .6px rgba(255,255,255,.4))}
+/* dark screens on the dark panel: a 1px light outline that follows each screen's rounded corners, so its edge is clear */
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .cs-shot{filter:drop-shadow(1px 0 0 rgba(255,255,255,.26)) drop-shadow(-1px 0 0 rgba(255,255,255,.26)) drop-shadow(0 1px 0 rgba(255,255,255,.26)) drop-shadow(0 -1px 0 rgba(255,255,255,.26))}}
+:root[data-theme="dark"] .cs-shot{filter:drop-shadow(1px 0 0 rgba(255,255,255,.26)) drop-shadow(-1px 0 0 rgba(255,255,255,.26)) drop-shadow(0 1px 0 rgba(255,255,255,.26)) drop-shadow(0 -1px 0 rgba(255,255,255,.26))}
 
 .cs{padding-top:28px}
 .cs-site{padding-bottom:clamp(48px,8vw,104px)}
 .cs-site a{display:inline-block;color:var(--ink)}
 .cs-site svg{height:26px;width:auto;display:block}
-.cs-next{margin-top:clamp(64px,8vw,104px);border-top:1px solid var(--rule);padding-top:28px;display:flex;justify-content:space-between;gap:24px;font-size:15px}
-.cs-next a{color:var(--ink);text-decoration:none}
-.cs-foot{margin-top:clamp(64px,8vw,120px);border-top:1px solid var(--rule);padding:28px 0 0;display:flex;justify-content:center;font-size:13px;color:var(--soft)}
+.cs-foot{margin-top:clamp(64px,8vw,120px);border-top:1px solid var(--rule);padding-top:28px;display:grid;grid-template-columns:1fr auto 1fr;align-items:baseline;gap:16px;font-size:15px}
+.cs-foot a{color:var(--ink);text-decoration:none}
+.cs-foot a:last-child{text-align:right}
+.cs-foot span{font-size:13px;color:var(--soft)}
 </style>
 </head><body>
 <div class="cs">
@@ -110,8 +111,7 @@ body{background:var(--bg);color:var(--body);font:400 18px/1.55 Inter,"Helvetica 
 <div class="cs-text"><h2>Both flows shipped.</h2><div><p>Creating a wallet and importing one both went live in their rebuilt form. The squad was there to bring in people from ordinary money, and the front door is now built for them.</p><p>We also left 3 models for onboarding’s next step. One asks what the wallet is for and picks the method itself.</p></div></div>
 </section>
 </main>
-<nav class="cs-next"><a href="../">← All work</a><a href="../state-farm/">State Farm →</a></nav>
-<footer class="cs-foot"><span>&copy; 2026 Clarusac</span></footer>
+<footer class="cs-foot"><a href="../">← All work</a><span>&copy; 2026 Clarusac</span><a href="../state-farm/">State Farm →</a></footer>
 </div>
 <script>
 (function(){var s=[].slice.call(document.querySelectorAll('.cs-scr'));

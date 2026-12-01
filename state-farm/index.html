@@ -1847,9 +1847,10 @@ body{background:var(--bg);color:var(--body);font:400 18px/1.55 Inter,"Helvetica 
 .cs-site{padding-bottom:clamp(48px,8vw,104px)}
 .cs-site a{display:inline-block;color:var(--ink)}
 .cs-site svg{height:26px;width:auto;display:block}
-.cs-next{margin-top:clamp(64px,8vw,104px);border-top:1px solid var(--rule);padding-top:28px;display:flex;justify-content:space-between;gap:24px;font-size:15px}
-.cs-next a{color:var(--ink);text-decoration:none}
-.cs-foot{margin-top:clamp(64px,8vw,120px);border-top:1px solid var(--rule);padding:28px 0 0;display:flex;justify-content:center;font-size:13px;color:var(--soft)}
+.cs-foot{margin-top:clamp(64px,8vw,120px);border-top:1px solid var(--rule);padding-top:28px;display:grid;grid-template-columns:1fr auto 1fr;align-items:baseline;gap:16px;font-size:15px}
+.cs-foot a{color:var(--ink);text-decoration:none}
+.cs-foot a:last-child{text-align:right}
+.cs-foot span{font-size:13px;color:var(--soft)}
 </style>
 </head><body>
 
@@ -5545,8 +5546,7 @@ body{background:var(--bg);color:var(--body);font:400 18px/1.55 Inter,"Helvetica 
 <div class="cs-text"><h2>Handed over complete.</h2><div><p>The final set covers every function of the original screen and adds filters, favorites, playback controls, voice notes and reminders.</p><p>We were asked to improve one screen. We handed over the whole app, and State Farm approved it.</p></div></div>
 </section>
 </main>
-<nav class="cs-next"><a href="../">← All work</a><a href="../confirmo/">Confirmo →</a></nav>
-<footer class="cs-foot"><span>&copy; 2026 Clarusac</span></footer>
+<footer class="cs-foot"><a href="../">← All work</a><span>&copy; 2026 Clarusac</span><a href="../confirmo/">Confirmo →</a></footer>
 </div>
 <script>
 (function(){var s=[].slice.call(document.querySelectorAll('.cs-scr'));
